@@ -1,0 +1,20 @@
+AddonId: RecompLauncherLibrary_6f3d2b8a-41c7-4e0b-9a52-7c1e5d93b0a4
+Type: GameLibrary
+Name: RecompLauncher
+Author: ssytu
+ShortDescription: Imports PC recompilations (recomps) installed with RecompLauncher, kept in sync automatically.
+Description: |
+  Imports every recomp installed in RecompLauncher (https://github.com/elripalda/RecompLauncher) into Playnite and keeps the library in sync.
+  - Original game titles, descriptions, genres, developers and release dates from the RecompLauncher catalog
+  - Official portrait cover, icon and logo
+  - Launches through RecompLauncher (keeps its settings) with playtime tracking
+  - Merges duplicates created by other libraries (e.g. Steam non-Steam shortcuts)
+  - Passes the IGDB id to the Selene theme so it fetches the right screenshots
+  Unofficial: not affiliated with RecompLauncher.
+IconUrl: https://raw.githubusercontent.com/ssytu/playnite-recomplauncher-library/main/icon.png
+InstallerManifestUrl: https://raw.githubusercontent.com/ssytu/playnite-recomplauncher-library/main/installer.yaml
+SourceUrl: https://github.com/ssytu/playnite-recomplauncher-library
+Tags: ["RecompLauncher", "Recomp", "Library", "Emulation"]
+Links:
+  GitHub: https://github.com/ssytu/playnite-recomplauncher-library
+  RecompLauncher: https://github.com/elripalda/RecompLauncher

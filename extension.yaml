@@ -1,0 +1,12 @@
+Id: RecompLauncherLibrary_6f3d2b8a-41c7-4e0b-9a52-7c1e5d93b0a4
+Name: RecompLauncher
+Author: ssytu
+Version: 1.0.0
+Module: RecompLauncherLibrary.dll
+Type: GameLibrary
+Icon: icon.png
+Links:
+  - Name: RecompLauncher
+    Url: https://github.com/elripalda/RecompLauncher
+  - Name: Source code
+    Url: https://github.com/ssytu/playnite-recomplauncher-library
