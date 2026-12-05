@@ -83,15 +83,6 @@ No SDK required: the script uses the C# compiler that ships with Windows (.NET F
 Use `-PlayniteDir` if Playnite is not installed in `%LOCALAPPDATA%\Playnite`.
 `tools\make-icon.ps1` regenerates `icon.png`.
 
-### Releasing a new version (maintainers)
-
-1. Bump `Version` in `extension.yaml`.
-2. `.\build.ps1`, then create a GitHub release `vX.Y.Z` with the `.pext` from `dist\`.
-3. Add a new entry at the top of `Packages` in `installer.yaml` (version, date, package URL, changelog) and push.
-
-Automatic updates inside Playnite only work once the add-on is listed in the official Playnite add-on database
-(manifest ready in `addon-database/`). Until then, users update by installing the new `.pext` from the Releases page.
-
 ## Translations
 
 Strings live in `src/Loc.cs` (one dictionary per language). Pull requests welcome.
