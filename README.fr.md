@@ -5,6 +5,15 @@
 Plugin de bibliothèque Playnite qui importe automatiquement les recomps installés dans
 [RecompLauncher](https://github.com/elripalda/RecompLauncher).
 
+## Captures d'écran
+
+| | |
+|---|---|
+| ![God of War III Remastered (SpartanPort) dans la bibliothèque](docs/screenshots/home-god-of-war.webp) | ![Fiche de God of War III Remastered](docs/screenshots/details-god-of-war.webp) |
+| ![Asura's Wrath (Vajra) dans la bibliothèque](docs/screenshots/home-asuras-wrath.webp) | ![Fiche d'Asura's Wrath](docs/screenshots/details-asuras-wrath.webp) |
+
+*Recomps importés par ce plugin (SpartanPort et Vajra), affichés avec le thème plein écran [Selene](https://playnite.link/addons.html#Selene_a98e0027-fa6a-4f5e-a087-bad8d69f2443) de Matthew Silva. Titres originaux, logos et jaquettes officiels, métadonnées et captures IGDB sont remplis automatiquement.*
+
 ## Fonctionnement
 
 | Source (RecompLauncher) | Utilisation |

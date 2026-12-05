@@ -7,6 +7,15 @@ A [Playnite](https://playnite.link) library plugin that imports the PC recompila
 
 > Unofficial plugin, not affiliated with RecompLauncher. It only **reads** RecompLauncher's data files and never writes to them.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![God of War III Remastered (SpartanPort) in the library](docs/screenshots/home-god-of-war.webp) | ![God of War III Remastered details](docs/screenshots/details-god-of-war.webp) |
+| ![Asura's Wrath (Vajra) in the library](docs/screenshots/home-asuras-wrath.webp) | ![Asura's Wrath details](docs/screenshots/details-asuras-wrath.webp) |
+
+*Recomps imported by this plugin (SpartanPort and Vajra), shown with the [Selene](https://playnite.link/addons.html#Selene_a98e0027-fa6a-4f5e-a087-bad8d69f2443) fullscreen theme by Matthew Silva. Original titles, official logos and covers, metadata and IGDB screenshots are filled in automatically.*
+
 ## Features
 
 - **Import** of every recomp installed in RecompLauncher, on library updates and at Playnite startup.
